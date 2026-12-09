@@ -60,12 +60,12 @@ jobs:
 
           s = s.replace(
               'namespace = "com.example.kashmir_vegitable"',
-              'namespace = "com.kashmirvegitable.app"'
+              'namespace = "app.kashmirvegitable.com"'
           )
 
           s = s.replace(
               'applicationId = "com.example.kashmir_vegitable"',
-              'applicationId = "com.kashmirvegitable.app"'
+              'applicationId = "":
           )
 
           p.write_text(s)
