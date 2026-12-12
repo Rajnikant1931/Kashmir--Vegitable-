@@ -65,7 +65,8 @@ jobs:
 
           s = s.replace(
               'applicationId = "com.example.kashmir_vegitable"',
-              'applicationId = "":
+              'applicationId = "app.kashmirvegitable.com"'
+          )":
           )
 
           p.write_text(s)
